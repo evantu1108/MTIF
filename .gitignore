@@ -1,0 +1,43 @@
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+.ipynb_checkpoints/
+
+# Local environments and editor state
+.env
+.venv/
+env/
+venv/
+.vscode/
+.idea/
+
+# Datasets and downloaded archives
+data/
+ARMUL/UCI_HAR_Dataset/**/*.zip
+*.zip
+*.tar
+*.tar.gz
+
+# Generated experiment outputs
+checkpoints/
+results/
+attr/
+models/
+slurms/
+*.pt
+*.pth
+*.ckpt
+*.out
+*.log
+*.txt
+
+# Local installers and large scratch artifacts
+cuda_*.run
+wget-log*
+AKVb28ZmgDiGdRMNkX5WJvo*
+
+# Generated figures and notebooks
+*.png
+*.ipynb
+!Influence_Function_for_Multitask_Learning.pdf

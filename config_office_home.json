@@ -1,0 +1,58 @@
+{
+    "num_epochs" : 25,
+    "seed" : 99,
+    "training_size" : [1435,2596,2635,2586],
+    "task_num" : 4,
+    "dataset" : "office-home",
+    "num_classes" : 65,
+    "model_name" : "Encoder_Office",
+    "batch_size" : 32,
+    "test_size" : [527, 923, 944, 925],
+    "val_size"  : [465, 846, 860, 846],
+    "adversarial" : false,
+    "adversarial_size" : 0.1,
+    "device" : 0,
+    "epoch": 50,
+    "trak_proj_dim" : 512,
+    "num_checkpoints" : 1,
+    "task_names": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real_World"
+    ],
+    "random_select" : true,
+    "selected_task" : null,
+    "optim_param": {
+        "optim": "adam",
+        "lr": 1e-4,
+        "weight_decay": 1e-5,
+        "amsgrad": true
+    },
+    "scheduler_param": null,
+    "kwargs": {
+        "weight_args": {
+            "T": 2.0,
+            "calpha": 0.5,
+            "rescale": 1,
+            "alpha": 1.5,
+            "STCH_mu": 1.0,
+            "STCH_warmup_epoch": 4,
+            "DB_beta": 1.0,
+            "DB_beta_sigma": 0,
+            "robust_step_size": 0.01
+        },
+        "arch_args": {
+            "img_size": [3, 32, 32],
+            "num_experts": [3, 3, 3, 3, 3, 3, 3, 3, 3, 3],
+            "kgamma": 1.0,
+            "num_nonzeros": 1
+        }
+    },
+    "tasks": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real_World"
+    ]
+}

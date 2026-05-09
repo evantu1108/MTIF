@@ -1,0 +1,55 @@
+{
+    "num_epochs" : 25,
+    "seed" : 99,
+    "training_size" : [1680,287,466],
+    "dataset" : "office-31",
+    "task_num" : 3,
+    "model_name" : "Encoder_Office",
+    "batch_size" : 32,
+    "test_size" : [585,122,180],
+    "num_classes" : 31,
+    "val_size"  : [552,89,149],
+    "adversarial" : false,
+    "adversarial_size" : 0.1,
+    "device" : 0,
+    "epoch": 50,
+    "trak_proj_dim" : 512,
+    "num_checkpoints" : 1,
+    "task_names": [
+        "amazon",
+        "dslr",
+        "webcam"
+    ],
+    "random_select" : true,
+    "selected_task" : null,
+    "optim_param": {
+        "optim": "adam",
+        "lr": 1e-4,
+        "weight_decay": 1e-5,
+        "amsgrad": true
+    },
+    "scheduler_param": null,
+    "kwargs": {
+        "weight_args": {
+            "T": 2.0,
+            "calpha": 0.5,
+            "rescale": 1,
+            "alpha": 1.5,
+            "STCH_mu": 1.0,
+            "STCH_warmup_epoch": 4,
+            "DB_beta": 1.0,
+            "DB_beta_sigma": 0,
+            "robust_step_size": 0.01
+        },
+        "arch_args": {
+            "img_size": [3, 32, 32],
+            "kgamma": 1.0,
+            "num_nonzeros": 1
+        }
+    },
+    "tasks": [
+        "amazon",
+        "dslr",
+        "webcam"
+    ]
+}
